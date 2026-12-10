@@ -4,6 +4,18 @@ Source references and stored dimensions are recorded below. Older attribution ga
 
 Direct wallpaper ZIPs for six recent updates were unavailable during collection; they may contain additional variants.
 
+## Deep Freeze
+
+### P53: Deep Freeze Key Art
+
+[2560 × 1440 PNG](artwork/deep-freeze/deep-freeze-key-art-p53-2560x1440.png) · Official artwork · Primary source
+
+Creator: Mojang Studios.
+
+[Source reference](https://minecraft.wiki/w/Deep_Freeze)
+
+Automatically archived from Minecraft Wiki (Deep Freeze Key Art.png).
+
 ## Wilderness Bound
 
 ### P01: Key art — no logo
