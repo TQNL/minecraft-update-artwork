@@ -1,6 +1,8 @@
 # Reconstruction quality review
 
-The current collection contains **20 reviewed derivatives alongside 48 unchanged original source files**. The latest adopted refinement updates five images: both Tricky Trials versions, the Trails & Tales panorama and both expanded Aquatic banners. No new AI generation was used for this refinement.
+[Current collection and later additions](../COLLECTION-STATUS.md)
+
+This reconstruction review covers **20 reviewed derivatives alongside 48 unchanged original source files**. The latest adopted refinement updates five images: both Tricky Trials versions, the Trails & Tales panorama and both expanded Aquatic banners. No new AI generation was used for this refinement.
 
 Tricky Trials and the panorama receive restrained sharpening in softer source detail. Aquatic combines the original expanded side artwork with its native centre, a small inherited AI title-removal water fill, and mild detail and sharpness-transition adjustments. Its source-specific bubble treatments and resolution differences remain. The titled banner shares the same scene with its existing custom title overlay.
 

@@ -1,7 +1,27 @@
 {
-  "updated": "2026-09-08",
+  "updated": "2026-12-10",
   "order": "newest first",
   "assets": [
+    {
+      "id": "P53",
+      "update": "Deep Freeze",
+      "title": "Deep Freeze Key Art",
+      "classification": "Official artwork",
+      "source_page": "https://minecraft.wiki/w/Deep_Freeze",
+      "creator": "Mojang Studios",
+      "note": "Automatically archived from Minecraft Wiki (Deep Freeze Key Art.png).",
+      "primary": true,
+      "file": "artwork/deep-freeze/deep-freeze-key-art-p53-2560x1440.png",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "bytes": 2883918,
+      "sha256": "9d759583a716c69a1bb6fc04f111ae51b64beaea6c822c563779f3fb4656aa76",
+      "preview": ".catalogue/previews/P53.jpg",
+      "origin": "source",
+      "role": "key-art",
+      "source_image": null
+    },
     {
       "update": "Wilderness Bound",
       "title": "Key art — no logo",

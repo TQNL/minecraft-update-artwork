@@ -1,10 +1,10 @@
 # Minecraft Update Artwork
 
-A visual archive of Minecraft update artwork, from **Wilderness Bound** to the **Redstone Update**, arranged newest first.
+A visual archive of Minecraft update artwork, from **Deep Freeze** to **Redstone Update**, arranged newest first.
 
-![Wilderness Bound key art](.catalogue/previews/01.jpg)
+![Latest update artwork](.catalogue/previews/P53.jpg)
 
-**68 images · 26 updates**
+**69 images · 27 updates**
 
 Browse online: **[Key art showcase](https://tqnl.github.io/minecraft-update-artwork/showcase.html)** · **[Complete gallery](https://tqnl.github.io/minecraft-update-artwork/index.html)**. No download is needed. You can also open [showcase.html](showcase.html) or [index.html](index.html) locally. Primary labels identify the archive's preferred source scene; they do not assert an official publisher ranking.
 
@@ -22,6 +22,7 @@ The update folders follow the default branch layout. Added images sit beside the
 
 | Update | Files | Primary source |
 | :--- | ---: | :--- |
+| [Deep Freeze](artwork/deep-freeze) | 1 | [P53](artwork/deep-freeze/deep-freeze-key-art-p53-2560x1440.png) |
 | [Wilderness Bound](artwork/01-wilderness-bound) | 1 | [P01](artwork/01-wilderness-bound/key-art-no-logo-2560x1440.png) |
 | [Chaos Cubed](artwork/02-chaos-cubed) | 3 | [P02](artwork/02-chaos-cubed/key-art-no-logo-2560x1440.png) |
 | [Tiny Takeover](artwork/03-tiny-takeover) | 4 | [P05](artwork/03-tiny-takeover/key-art-no-logo-2048x1440.png) |

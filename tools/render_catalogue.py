@@ -24,9 +24,9 @@ def render():
     branch_link = 'https://github.com/TQNL/minecraft-update-artwork/tree/ai-reconstruction'
     readme = f'''# Minecraft Update Artwork
 
-A visual archive of Minecraft update artwork, from **Wilderness Bound** to the **Redstone Update**, arranged newest first.
+A visual archive of Minecraft update artwork, from **{esc(groups[0])}** to **{esc(groups[-1])}**, arranged newest first.
 
-![Wilderness Bound key art](.catalogue/previews/01.jpg)
+![Latest update artwork]({assets[0]["preview"]})
 
 **{len(assets)} images · {len(groups)} updates**
 
@@ -60,6 +60,7 @@ This is an independent archive. Artwork and trademarks belong to their respectiv
 '''
     if reconstruction:readme=readme.replace('## Browse the collection','The update folders follow the default branch layout. Added images sit beside their source images in `artwork/`; each affected folder has a short README explaining its additions. See **[results, quality limits and excluded files](reconstruction/RESULTS.md)** and **[progress and validation](reconstruction/progress.json)**.\n\n## Browse the collection')
     if reconstruction:readme=readme.replace('## Browse the collection','**[Quality review and methods](reconstruction/quality-review/README.md)**\n\n## Browse the collection')
+    if not reconstruction:readme=readme.replace('You can also open [showcase.html](showcase.html) or [index.html](index.html) locally.', 'You can also open [index.html](index.html) locally.')
     (ROOT/'README.md').write_text(readme,encoding='utf-8')
     source='# Sources and resolution notes\n\nSource references and stored dimensions are recorded below. Older attribution gaps remain explicit. Promotional panoramas are separate from key-art scenes.\n\nDirect wallpaper ZIPs for six recent updates were unavailable during collection; they may contain additional variants.\n\n'
     kinds=list(dict.fromkeys(a['classification'] for a in assets))
@@ -89,6 +90,7 @@ This is an independent archive. Artwork and trademarks belong to their respectiv
         page.append('</div></section>')
     page.append(f'<p id="empty" hidden>No artwork matches. Try another update or clear the filters.</p></main><footer>Independent archive · Artwork belongs to its respective creators · Updated {data["updated"]}</footer><script src=".catalogue/filter.js"></script></body></html>')
     markup='\n'.join(page)
+    if not reconstruction:markup=markup.replace('<a href="showcase.html">Key art showcase</a>', '')
     if reconstruction:markup=markup.replace('</nav>','<a href="'+branch_link+'/reconstruction/quality-review/README.md">Quality review &amp; methods</a></nav>',1)
     (ROOT/'index.html').write_text(markup,encoding='utf-8')
     (ROOT/'SOURCES.md').write_text(source,encoding='utf-8')
